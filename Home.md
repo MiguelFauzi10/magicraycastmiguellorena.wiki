@@ -165,16 +165,16 @@ Fim de jogo.
 
 # Link unity version control
 
-https://cloud.unity.com/home/organizations/4674204493289
+- https://cloud.unity.com/home/organizations/4674204493289
 
 
 # Assets usados 
 
-## https://assetstore.unity.com/packages/2d/textures-materials/brick-textures-lite-free-289917
+- https://assetstore.unity.com/packages/2d/textures-materials/brick-textures-lite-free-289917
 
-## https://assetstore.unity.com/packages/3d/props/weapons/low-poly-stylized-medieval-weapon-pack-257450
+- https://assetstore.unity.com/packages/3d/props/weapons/low-poly-stylized-medieval-weapon-pack-257450
 
-## https://assetstore.unity.com/packages/2d/textures-materials/wood/hand-painted-seamless-wood-texture-vol-6-162145
+- https://assetstore.unity.com/packages/2d/textures-materials/wood/hand-painted-seamless-wood-texture-vol-6-162145
 
 # Ferramentas utilizadas 
 
