@@ -179,8 +179,8 @@ https://cloud.unity.com/home/organizations/4674204493289
 # Ferramentas utilizadas 
 
 Unity Engine
-## Linguagem C#
-## Unity Version Control
-## Visual Studio code 
-## Asset Store da Unity
+- Linguagem C#
+-  Unity Version Control
+-  Visual Studio code 
+- Asset Store da Unity
 
