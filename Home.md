@@ -42,7 +42,7 @@ Por fim, foi realizada a etapa de testes iniciais, com o objetivo de verificar o
 
 
 
-# Implementação do Raycast
+# Implementação do Raycast (MagicRay)
 
 Após definirmos e organizarmos o cenário, adicionando os componentes de física e os colisores necessários para a interação dos objetos, o próximo passo foi programar o lançamento dos raycasts e definir como eles seriam utilizados dentro da gameplay.
 
